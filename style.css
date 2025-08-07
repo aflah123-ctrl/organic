@@ -1,0 +1,97 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.navbar-brand{
+    font-size: 2rem;
+    color: black;
+}
+.navbar-brand:hover{
+    color:black;
+}
+.nav-link {
+    margin-right: 10px;
+    margin-left: 10px;
+    text-transform: uppercase;
+     font-family: 'rubik',sans-serif;
+
+}
+.nav-link:hover{
+    color: black;
+
+}
+.search{
+    height:40px;
+    width:80%;
+    border-radius: 60px;
+    outline: none;
+    border: 2px solid rgb(248, 26,92);
+    margin-right: -35px;
+    font-family: 'rubik',sans-serif;
+
+}
+.btn0{
+    height:40px;
+    width: 40%;
+    outline: none;
+    border: none;
+    background:rgb(248, 26,92);
+    color :white;
+    border-radius: 60px;
+    font-weight: 700;
+}
+.main{
+    background: url(./drive-download-20250725T034702Z-1-001/background\ banner.jpg);
+    background-size: cover;
+    height: 100vh;
+    background-position: 100%;
+    width: 100%;
+}
+.main h1{
+    font-size: 4rem;
+    font-weight: 700;
+    
+}
+.btn1{
+    height:45px;
+    width:35%;
+    border:none;
+    background-color:rgba(248, 26,92) ;
+    color: white;
+    font-weight:700 ;
+    border-radius: 60px;
+
+}
+.btn1:hover{
+    background-color: red;
+    transition: 0.5;
+    
+}
+.images{
+    width:50px;
+    padding: 10px;
+}
+h1{
+    font-weight: 700;
+}
+.image-fluid{
+    width :50%;
+}
+h6{
+    font-weight: 700;
+}
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+}
+.apple{
+    background: linear-gradient(rgba(0,0,0,0.2),rgba(0,0,0,0.2))url(./drive-download-20250725T034702Z-1-001/backgroundblack.jpg);
+    background-size: cover;
+    height: 80vh;
+    width: 100%;
+}
